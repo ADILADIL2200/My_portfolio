@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aadil Ouajaa — Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Aadil Ouajaa, Full Stack Developer in Marrakech building fast, secure web apps with React, Laravel, PHP MVC, Node.js, and Socket.io."
+    />
+    <meta name="author" content="Aadil Ouajaa" />
+    <meta
+      name="keywords"
+      content="Aadil Ouajaa, Full Stack Developer, Marrakech, Morocco, React, Laravel, PHP MVC, Node.js, Express, MongoDB, Socket.io, Portfolio"
+    />
+    <meta name="theme-color" content="#0b1120" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aadil Ouajaa" />
+    <meta property="og:title" content="Aadil Ouajaa — Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Aadil Ouajaa, Full Stack Developer in Marrakech building fast, secure web apps with React, Laravel, PHP MVC, Node.js, and Socket.io."
+    />
+    <meta property="og:image" content="/assets/aistudio/9ff64428-3bd3-4422-85ea-94145cb9f49b_37f5a43b.png" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="ar_MA" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aadil Ouajaa — Full Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Aadil Ouajaa, Full Stack Developer in Marrakech specializing in React, Laravel, PHP MVC, Node.js, and real-time apps."
+    />
+    <meta name="twitter:image" content="/assets/aistudio/9ff64428-3bd3-4422-85ea-94145cb9f49b_37f5a43b.png" />
+
+    <!-- Google Fonts: Bricolage Grotesque (Display), Manrope (Body), Cairo (Arabic), JetBrains Mono (Tabular/Tech) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Cairo:wght@400;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Aadil Ouajaa",
+        "jobTitle": "Full Stack Developer",
+        "description": "Full Stack Developer specialized in React, Laravel, PHP (MVC), Node.js (Express), REST APIs, database design, and real-time web applications.",
+        "email": "mailto:adilouajaa@gmail.com",
+        "telephone": "+212711274640",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Marrakech",
+          "addressCountry": "MA"
+        },
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "NTIC SYBA Formation"
+        },
+        "sameAs": [
+          "https://github.com/ADILADIL2200",
+          "https://linkedin.com/in/adil-ouajaa-98131b2a3"
+        ],
+        "knowsLanguage": ["Arabic", "French", "English"]
+      }
+    </script>
+
+    <!-- Prevent theme & direction flash before hydration -->
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('portfolio_theme');
+          var theme = savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : 'dark';
+          var root = document.documentElement;
+          root.classList.toggle('dark', theme === 'dark');
+          var savedLang = localStorage.getItem('portfolio_lang') || navigator.language || 'en';
+          var shortLang = savedLang.toLowerCase().slice(0, 2);
+          if (shortLang === 'ar') {
+            root.setAttribute('dir', 'rtl');
+            root.setAttribute('lang', 'ar');
+          } else if (shortLang === 'fr') {
+            root.setAttribute('dir', 'ltr');
+            root.setAttribute('lang', 'fr');
+          } else {
+            root.setAttribute('dir', 'ltr');
+            root.setAttribute('lang', 'en');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#0b1120] dark:text-slate-100 antialiased selection:bg-indigo-500/30 selection:text-indigo-900 dark:selection:text-indigo-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

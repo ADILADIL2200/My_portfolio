@@ -1,0 +1,291 @@
+{
+  "meta": {
+    "title": "Aadil Ouajaa — Full Stack Developer",
+    "description": "Portfolio of Aadil Ouajaa, Full Stack Developer in Marrakech building fast, secure web apps with React, Laravel, PHP MVC, Node.js, and Socket.io."
+  },
+  "owner": {
+    "name": "Aadil Ouajaa",
+    "title": "Full Stack Developer",
+    "location": "Marrakech, Morocco"
+  },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "journey": "Journey",
+    "contact": "Contact",
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu",
+    "switchThemeLight": "Switch to light mode",
+    "switchThemeDark": "Switch to dark mode",
+    "languageSwitcher": "Select language",
+    "skipToContent": "Skip to main content"
+  },
+  "hero": {
+    "kicker": "Marrakech, Morocco · Open to opportunities",
+    "greeting": "Hello, I am",
+    "name": "Aadil Ouajaa",
+    "roles": [
+      "Full Stack Developer",
+      "React & Laravel Engineer",
+      "Node.js & REST API Builder",
+      "Real-Time Web Developer"
+    ],
+    "summary": "I design and engineer reliable, modern web applications from relational and document data models to crisp, responsive user interfaces—focused on performance, security, and maintainable architecture.",
+    "ctaProjects": "View Projects",
+    "ctaCv": "Download CV",
+    "ctaContact": "Contact",
+    "photoAlt": "Portrait of Aadil Ouajaa, Full Stack Developer",
+    "socialGithub": "Visit Aadil Ouajaa on GitHub",
+    "socialLinkedin": "Visit Aadil Ouajaa on LinkedIn",
+    "socialEmail": "Send an email to Aadil Ouajaa"
+  },
+  "stats": {
+    "projectsValue": "4",
+    "projectsLabel": "Selected Projects",
+    "domainsValue": "6",
+    "domainsLabel": "Technical Domains",
+    "languagesValue": "3",
+    "languagesLabel": "Working Languages",
+    "graduationValue": "2026",
+    "graduationLabel": "Full Stack Diploma"
+  },
+  "about": {
+    "heading": "01. About",
+    "title": "Engineering full-stack products with clarity and discipline.",
+    "lead": "Full Stack Developer specialized in building modern web applications. Strong in PHP (MVC), Laravel, React and Node.js (Express).",
+    "body": "With hands-on experience designing REST APIs, structuring relational and NoSQL databases, and shipping real-time workflows powered by Socket.io, I approach every project with an emphasis on fast response times, practical security fundamentals, and clean, readable code.",
+    "pillars": {
+      "performance": {
+        "title": "Performance First",
+        "description": "Structured queries, lean front-end rendering, and responsive interaction budgets so applications stay swift under load."
+      },
+      "security": {
+        "title": "Security Minded",
+        "description": "Careful authentication flows, input validation, least-privilege routing, and foundational web and networking safeguards."
+      },
+      "quality": {
+        "title": "Maintainable Code",
+        "description": "Clean MVC separation, modular React components, predictable REST contracts, and disciplined Git workflows."
+      }
+    },
+    "facts": {
+      "basedInLabel": "Based in",
+      "basedInValue": "Marrakech, Morocco",
+      "focusLabel": "Core stack",
+      "focusValue": "React · Laravel · Node.js · PHP MVC",
+      "realtimeLabel": "Specialty",
+      "realtimeValue": "REST APIs & Socket.io Real-Time Apps",
+      "languagesLabel": "Languages",
+      "languagesValue": "Arabic · French · English"
+    }
+  },
+  "skills": {
+    "heading": "02. Skills",
+    "title": "Technologies and foundations across the stack.",
+    "subtitle": "A structured toolkit spanning modern client frameworks, server architectures, databases, and real-time communication.",
+    "filterAll": "All",
+    "groups": {
+      "frontend": {
+        "title": "Front-End",
+        "description": "Interactive component architectures, routing, and readable data visualizations.",
+        "items": [
+          "JavaScript",
+          "React.js",
+          "Next.js",
+          "Chart.js"
+        ]
+      },
+      "backend": {
+        "title": "Back-End",
+        "description": "Structured server applications, custom MVC foundations, and clean HTTP interfaces.",
+        "items": [
+          "PHP (MVC)",
+          "Laravel",
+          "Node.js / Express",
+          "REST API"
+        ]
+      },
+      "databases": {
+        "title": "Databases",
+        "description": "Document modeling, relational schemas, indexing habits, and data integrity.",
+        "items": [
+          "MongoDB",
+          "Database design"
+        ]
+      },
+      "realtime": {
+        "title": "Real-Time",
+        "description": "Low-latency bidirectional messaging, connection lifecycles, and live state updates.",
+        "items": [
+          "Socket.io"
+        ]
+      },
+      "tools": {
+        "title": "Tools & Formats",
+        "description": "Collaborative version control and structured payload exchange across services.",
+        "items": [
+          "Git & GitHub",
+          "JSON"
+        ]
+      },
+      "other": {
+        "title": "Foundations",
+        "description": "Problem-solving rigor and essential infrastructure awareness for production code.",
+        "items": [
+          "Algorithms & logical analysis",
+          "Networking & web security basics"
+        ]
+      }
+    }
+  },
+  "projects": {
+    "heading": "03. Projects",
+    "title": "Selected engineering work.",
+    "subtitle": "Web platforms built to solve concrete operational needs—select any project to inspect its architecture and scope.",
+    "filters": {
+      "all": "All",
+      "fullstack": "Full Stack",
+      "realtime": "Real-Time",
+      "backend": "Back-End"
+    },
+    "actions": {
+      "details": "View details",
+      "github": "GitHub",
+      "demo": "Live demo",
+      "close": "Close project details"
+    },
+    "modal": {
+      "overview": "Overview",
+      "highlights": "Key features",
+      "architecture": "Technical approach",
+      "stack": "Technologies used"
+    },
+    "status": {
+      "inProgress": "In progress",
+      "internship": "Internship · Rouandi",
+      "completed": "Completed"
+    },
+    "items": {
+      "lawSaas": {
+        "category": "Full Stack SaaS",
+        "year": "2026",
+        "title": "Legal Client Management SaaS",
+        "summary": "Multi-workspace platform for law firms combining structured client dossiers, real-time lawyer–client messaging, and a centralized administrative dashboard.",
+        "description": "An ongoing SaaS application tailored to legal practices that need confidential, well-organized client handling. It coordinates a React client with Laravel core business APIs and a dedicated Express.js + Socket.io messaging service for instant, traceable communication.",
+        "highlights": [
+          "Real-time chat channels between attorneys, staff, and clients powered by Socket.io",
+          "Role-aware administrative dashboard to oversee active cases, timelines, and accounts",
+          "Secure data handling with structured validation and segregated access rules",
+          "Modular hybrid backend separating REST management workflows from live socket events"
+        ],
+        "architecture": "Designed as a decoupled front-end in React talking to Laravel REST endpoints for domain persistence and authentication, paired with an Express.js real-time node dedicated to Socket.io connections.",
+        "imageAlt": "Legal client management SaaS dashboard displayed on a frameless monitor"
+      },
+      "printerFleet": {
+        "category": "Enterprise Web App",
+        "year": "2026",
+        "title": "Printer Fleet Management System",
+        "summary": "Operational web application developed during my internship at Rouandi to centralize equipment tracking, technician interventions, and maintenance schedules.",
+        "description": "Built on-site for Rouandi in Marrakech to replace fragmented tracking records with a single web platform. Staff can monitor deployed printing equipment, log and assign intervention tickets, review service history, and anticipate recurring maintenance needs.",
+        "highlights": [
+          "Centralized inventory tracking printer models, locations, and operational history",
+          "Intervention workflow to record incidents, assign follow-ups, and track resolution",
+          "Maintenance planning focused on reducing unplanned downtime across client sites",
+          "Clean operational interface adapted for fast daily updates by technical teams"
+        ],
+        "architecture": "Full-stack MVC architecture backed by a normalized relational database linking client sites, devices, intervention logs, and maintenance cycles.",
+        "imageAlt": "Modern enterprise multifunction printer bay paired with a fleet analytics tablet"
+      },
+      "realtimeChat": {
+        "category": "Real-Time Application",
+        "year": "2025",
+        "title": "Real-Time Chat Application",
+        "summary": "Instant messaging platform built on Express.js, Socket.io, and MongoDB supporting persistent conversations and reliable session lifecycle management.",
+        "description": "A dedicated messaging application engineered around event-driven WebSocket communication. Users exchange messages instantaneously while the server tracks active connections, handles graceful reconnects, and persists conversation history in MongoDB.",
+        "highlights": [
+          "Instant bidirectional message delivery using Socket.io event channels",
+          "Reliable connection, disconnection, and presence tracking across clients",
+          "Structured MongoDB persistence for retrieving complete message history",
+          "Clean, distraction-free messaging layout optimized for both desktop and mobile"
+        ],
+        "architecture": "Event-driven Node.js and Express server managing room-scoped Socket.io sockets with asynchronous writes and indexed queries against MongoDB collections.",
+        "imageAlt": "Minimalist glass interface mockup showcasing instant messaging threads"
+      },
+      "blogCms": {
+        "category": "Publishing Platform",
+        "year": "2025",
+        "title": "Blog Management System",
+        "summary": "Custom PHP MVC content platform with user authentication, full article CRUD workflows, and an administrative statistics dashboard powered by Chart.js.",
+        "description": "Crafted from scratch without a heavy framework to master clean MVC fundamentals. The application separates routing, controllers, models, and views while giving editors authenticated publishing tools and interactive analytics.",
+        "highlights": [
+          "Session-based authentication protecting editorial and administrative routes",
+          "Complete create, read, update, and delete workflows for articles and categories",
+          "Interactive admin dashboard visualizing publishing metrics via Chart.js",
+          "Reusable custom PHP MVC router and data-access layer"
+        ],
+        "architecture": "Object-oriented PHP structured strictly in Model-View-Controller layers, paired with vanilla JavaScript interactivity and JSON-fed Chart.js dashboards.",
+        "imageAlt": "Dark laptop on a slate desk showing a blog publishing analytics dashboard"
+      }
+    }
+  },
+  "timeline": {
+    "heading": "04. Experience & Education",
+    "title": "Practical field work grounded in formal training.",
+    "subtitle": "Key milestones shaping my path as a Full Stack Developer.",
+    "types": {
+      "experience": "Experience",
+      "education": "Education"
+    },
+    "items": {
+      "rouandi": {
+        "period": "Apr 2026 – May 2026",
+        "role": "Full Stack Developer Intern",
+        "organization": "Rouandi · Marrakech, Morocco",
+        "description": "Contributed across front-end and back-end development tasks and built the company's printer fleet management system to streamline equipment tracking, technician interventions, and preventive maintenance."
+      },
+      "ntic": {
+        "period": "Diploma obtained",
+        "role": "Specialized Technician in Digital Development — Full Stack",
+        "organization": "NTIC SYBA Formation · Marrakech, Morocco",
+        "description": "Comprehensive hands-on program covering front-end frameworks, PHP (MVC) and Laravel, Node.js, REST API engineering, relational and NoSQL database design, algorithms, and web security fundamentals."
+      }
+    }
+  },
+  "contact": {
+    "heading": "05. Contact",
+    "title": "Let's discuss your next web project.",
+    "subtitle": "Available for junior full-stack roles, internships, and select freelance builds in Marrakech or remotely.",
+    "directTitle": "Direct channels",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "locationLabel": "Location",
+    "profilesLabel": "Profiles",
+    "copyEmail": "Copy email address",
+    "copied": "Copied",
+    "form": {
+      "nameLabel": "Full name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell me briefly about your project, timeline, or opportunity...",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "errors": {
+        "nameRequired": "Please enter your name (at least 2 characters).",
+        "emailRequired": "Please enter a valid email address.",
+        "messageRequired": "Please enter a message (at least 10 characters).",
+        "sendFailed": "Could not send your message right now. Please email adilouajaa@gmail.com directly."
+      },
+      "successTitle": "Message received",
+      "successBody": "Thank you for reaching out. I will review your note and get back to you shortly.",
+      "demoNotice": "Preview mode: add your EmailJS keys in .env to deliver live emails straight to your inbox.",
+      "sendAnother": "Send another message"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "backToTop": "Back to top"
+  }
+}

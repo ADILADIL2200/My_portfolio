@@ -1,0 +1,291 @@
+{
+  "meta": {
+    "title": "Aadil Ouajaa — Développeur Full Stack",
+    "description": "Portfolio d'Aadil Ouajaa, Développeur Full Stack à Marrakech spécialisé en React, Laravel, PHP MVC, Node.js et applications web temps réel."
+  },
+  "owner": {
+    "name": "Aadil Ouajaa",
+    "title": "Développeur Full Stack",
+    "location": "Marrakech, Maroc"
+  },
+  "nav": {
+    "about": "À propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "journey": "Parcours",
+    "contact": "Contact",
+    "menuOpen": "Ouvrir le menu de navigation",
+    "menuClose": "Fermer le menu de navigation",
+    "switchThemeLight": "Passer en mode clair",
+    "switchThemeDark": "Passer en mode sombre",
+    "languageSwitcher": "Choisir la langue",
+    "skipToContent": "Aller au contenu principal"
+  },
+  "hero": {
+    "kicker": "Marrakech, Maroc · Disponible pour opportunités",
+    "greeting": "Bonjour, je suis",
+    "name": "Aadil Ouajaa",
+    "roles": [
+      "Développeur Full Stack",
+      "Ingénieur React & Laravel",
+      "Créateur d'API REST & Node.js",
+      "Développeur Web Temps Réel"
+    ],
+    "summary": "Je conçois et développe des applications web modernes et fiables, de la modélisation des bases de données jusqu'aux interfaces réactives—avec une exigence constante de performance, sécurité et qualité de code.",
+    "ctaProjects": "Voir les projets",
+    "ctaCv": "Télécharger le CV",
+    "ctaContact": "Me contacter",
+    "photoAlt": "Portrait d'Aadil Ouajaa, Développeur Full Stack",
+    "socialGithub": "Voir le profil GitHub d'Aadil Ouajaa",
+    "socialLinkedin": "Voir le profil LinkedIn d'Aadil Ouajaa",
+    "socialEmail": "Envoyer un e-mail à Aadil Ouajaa"
+  },
+  "stats": {
+    "projectsValue": "4",
+    "projectsLabel": "Projets sélectionnés",
+    "domainsValue": "6",
+    "domainsLabel": "Domaines techniques",
+    "languagesValue": "3",
+    "languagesLabel": "Langues maîtrisées",
+    "graduationValue": "2026",
+    "graduationLabel": "Diplôme Full Stack"
+  },
+  "about": {
+    "heading": "01. À propos",
+    "title": "Concevoir des produits web avec rigueur et clarté.",
+    "lead": "Développeur Full Stack spécialisé dans la création d'applications web modernes. Solide maîtrise de PHP (MVC), Laravel, React et Node.js (Express).",
+    "body": "Expérimenté dans la conception d'API REST, l'architecture de bases de données relationnelles et NoSQL ainsi que le développement d'applications en temps réel avec Socket.io. J'accorde une attention particulière à la performance, à la sécurité et à la lisibilité du code.",
+    "pillars": {
+      "performance": {
+        "title": "Performance maîtrisée",
+        "description": "Requêtes optimisées, rendu front-end léger et interactions fluides afin d'offrir une expérience rapide au quotidien."
+      },
+      "security": {
+        "title": "Culture sécurité",
+        "description": "Authentification rigoureuse, validation systématique des entrées, contrôle des accès et bonnes pratiques réseau et web."
+      },
+      "quality": {
+        "title": "Code maintenable",
+        "description": "Séparation MVC propre, composants React modulaires, contrats REST cohérents et suivi rigoureux sous Git."
+      }
+    },
+    "facts": {
+      "basedInLabel": "Localisation",
+      "basedInValue": "Marrakech, Maroc",
+      "focusLabel": "Stack principale",
+      "focusValue": "React · Laravel · Node.js · PHP MVC",
+      "realtimeLabel": "Spécialité",
+      "realtimeValue": "API REST & Apps Temps Réel Socket.io",
+      "languagesLabel": "Langues",
+      "languagesValue": "Arabe · Français · Anglais"
+    }
+  },
+  "skills": {
+    "heading": "02. Compétences",
+    "title": "Technologies et fondamentaux sur toute la chaîne.",
+    "subtitle": "Un socle technique structuré couvrant les interfaces modernes, le back-end, les bases de données et la communication en temps réel.",
+    "filterAll": "Tout",
+    "groups": {
+      "frontend": {
+        "title": "Front-End",
+        "description": "Architectures par composants interactives, routage et visualisation claire des données.",
+        "items": [
+          "JavaScript",
+          "React.js",
+          "Next.js",
+          "Chart.js"
+        ]
+      },
+      "backend": {
+        "title": "Back-End",
+        "description": "Applications serveur structurées, architecture MVC sur mesure et interfaces HTTP fiables.",
+        "items": [
+          "PHP (MVC)",
+          "Laravel",
+          "Node.js / Express",
+          "API REST"
+        ]
+      },
+      "databases": {
+        "title": "Bases de données",
+        "description": "Modélisation orientée documents, schémas relationnels et intégrité des données.",
+        "items": [
+          "MongoDB",
+          "Conception de bases de données"
+        ]
+      },
+      "realtime": {
+        "title": "Temps réel",
+        "description": "Messagerie bidirectionnelle à faible latence, cycle de connexion et mises à jour instantanées.",
+        "items": [
+          "Socket.io"
+        ]
+      },
+      "tools": {
+        "title": "Outils & Formats",
+        "description": "Gestion de versions collaborative et échange structuré de données entre services.",
+        "items": [
+          "Git & GitHub",
+          "JSON"
+        ]
+      },
+      "other": {
+        "title": "Fondamentaux",
+        "description": "Esprit d'analyse algorithmique et bases essentielles en réseau et sécurité web.",
+        "items": [
+          "Algorithmes & analyse logique",
+          "Bases réseau et sécurité web"
+        ]
+      }
+    }
+  },
+  "projects": {
+    "heading": "03. Projets",
+    "title": "Sélection de réalisations techniques.",
+    "subtitle": "Des plateformes web conçues pour répondre à des besoins opérationnels concrets—cliquez sur un projet pour explorer son architecture.",
+    "filters": {
+      "all": "Tous",
+      "fullstack": "Full Stack",
+      "realtime": "Temps réel",
+      "backend": "Back-End"
+    },
+    "actions": {
+      "details": "Voir les détails",
+      "github": "GitHub",
+      "demo": "Démo en ligne",
+      "close": "Fermer la fiche projet"
+    },
+    "modal": {
+      "overview": "Présentation",
+      "highlights": "Fonctionnalités clés",
+      "architecture": "Approche technique",
+      "stack": "Technologies utilisées"
+    },
+    "status": {
+      "inProgress": "En cours",
+      "internship": "Stage · Rouandi",
+      "completed": "Terminé"
+    },
+    "items": {
+      "lawSaas": {
+        "category": "SaaS Full Stack",
+        "year": "2026",
+        "title": "SaaS – Gestion clients pour cabinets d'avocats",
+        "summary": "Plateforme dédiée aux cabinets juridiques réunissant suivi structuré des dossiers, messagerie temps réel et tableau de bord administrateur sécurisé.",
+        "description": "Application SaaS en cours de développement pensée pour les cabinets d'avocats souhaitant centraliser la relation client en toute confidentialité. Elle associe une interface React aux API métier Laravel et à un service dédié Express.js + Socket.io pour les échanges instantanés.",
+        "highlights": [
+          "Messagerie en temps réel entre avocats, collaborateurs et clients via Socket.io",
+          "Tableau de bord administrateur pour piloter les dossiers, échéances et comptes",
+          "Gestion sécurisée des données avec validation stricte et contrôle des accès",
+          "Back-end hybride séparant les flux REST métier des événements temps réel"
+        ],
+        "architecture": "Front-end React découplé consommant les endpoints REST Laravel pour l'authentification et la persistance, couplé à un serveur Express.js dédié aux connexions Socket.io.",
+        "imageAlt": "Interface du SaaS de gestion clients pour cabinets d'avocats affichée sur un écran minimaliste"
+      },
+      "printerFleet": {
+        "category": "Application métier",
+        "year": "2026",
+        "title": "Gestion de parc d'imprimantes",
+        "summary": "Application web développée lors de mon stage chez Rouandi pour le suivi du matériel, la gestion des interventions et l'optimisation de la maintenance.",
+        "description": "Réalisée pour l'entreprise Rouandi à Marrakech afin de remplacer le suivi manuel par un outil web centralisé. Les équipes suivent les équipements déployés, enregistrent les interventions techniques, consultent l'historique et planifient la maintenance préventive.",
+        "highlights": [
+          "Inventaire centralisé des imprimantes, emplacements et historiques techniques",
+          "Suivi complet des interventions : signalement, affectation et clôture",
+          "Optimisation de la maintenance afin de réduire les interruptions de service",
+          "Interface claire pensée pour une saisie quotidienne rapide par les techniciens"
+        ],
+        "architecture": "Architecture Full Stack MVC appuyée sur une base de données relationnelle normalisée reliant sites clients, équipements, tickets d'intervention et cycles de maintenance.",
+        "imageAlt": "Imprimante multifonction d'entreprise accompagnée d'une tablette de suivi analytique"
+      },
+      "realtimeChat": {
+        "category": "Application temps réel",
+        "year": "2025",
+        "title": "Application de chat en temps réel",
+        "summary": "Messagerie instantanée développée avec Express.js, Socket.io et MongoDB assurant la gestion des connexions et le stockage persistant des messages.",
+        "description": "Application de messagerie conçue autour d'une communication événementielle WebSocket. Les utilisateurs échangent instantanément pendant que le serveur gère l'état des connexions, les reconnexions et l'archivage fiable des conversations dans MongoDB.",
+        "highlights": [
+          "Envoi et réception instantanés des messages via les canaux Socket.io",
+          "Gestion propre des connexions, déconnexions et présence des utilisateurs",
+          "Persistance structurée dans MongoDB pour consulter l'historique complet",
+          "Interface épurée et fluide adaptée aux écrans desktop et mobile"
+        ],
+        "architecture": "Serveur événementiel Node.js et Express orchestrant des salons Socket.io avec écritures asynchrones et requêtes indexées sur MongoDB.",
+        "imageAlt": "Maquette minimaliste en verre présentant une interface de messagerie instantanée"
+      },
+      "blogCms": {
+        "category": "Plateforme éditoriale",
+        "year": "2025",
+        "title": "Système de gestion de blog",
+        "summary": "CMS sur mesure en PHP MVC intégrant authentification, gestion CRUD des articles et tableau de bord administrateur enrichi de statistiques Chart.js.",
+        "description": "Développé entièrement sans framework lourd afin de maîtriser en profondeur l'architecture MVC. Le projet sépare clairement routage, contrôleurs, modèles et vues, tout en offrant un espace d'administration protégé et des graphiques interactifs.",
+        "highlights": [
+          "Authentification sécurisée par session pour l'espace rédaction et administration",
+          "Opérations CRUD complètes sur les articles et catégories éditoriales",
+          "Tableau de bord administrateur illustrant les statistiques avec Chart.js",
+          "Routeur PHP MVC personnalisé et couche d'accès aux données réutilisable"
+        ],
+        "architecture": "PHP orienté objet strictement structuré selon le motif Modèle-Vue-Contrôleur, enrichi en JavaScript natif et alimentant Chart.js en JSON.",
+        "imageAlt": "Ordinateur portable sombre posé sur de l'ardoise affichant un tableau de bord de blog"
+      }
+    }
+  },
+  "timeline": {
+    "heading": "04. Expérience & Formation",
+    "title": "Une pratique terrain ancrée dans une formation solide.",
+    "subtitle": "Les étapes clés de mon parcours de Développeur Full Stack.",
+    "types": {
+      "experience": "Expérience",
+      "education": "Formation"
+    },
+    "items": {
+      "rouandi": {
+        "period": "Avr. 2026 – Mai 2026",
+        "role": "Stagiaire Développeur Full Stack",
+        "organization": "Rouandi · Marrakech, Maroc",
+        "description": "Participation aux tâches front-end et back-end et réalisation du système de gestion du parc d'imprimantes de l'entreprise pour fluidifier le suivi du matériel, les interventions et la maintenance préventive."
+      },
+      "ntic": {
+        "period": "Diplôme obtenu",
+        "role": "Technicien Spécialisé en Développement Digital — Full Stack",
+        "organization": "NTIC SYBA Formation · Marrakech, Maroc",
+        "description": "Formation complète et pratique couvrant les frameworks front-end, PHP (MVC) et Laravel, Node.js, la création d'API REST, la conception de bases de données relationnelles et NoSQL, l'algorithmique et les bases de sécurité web."
+      }
+    }
+  },
+  "contact": {
+    "heading": "05. Contact",
+    "title": "Parlons de votre prochain projet web.",
+    "subtitle": "Disponible pour un poste Full Stack junior, une opportunité en entreprise ou un projet freelance à Marrakech ou à distance.",
+    "directTitle": "Coordonnées directes",
+    "emailLabel": "E-mail",
+    "phoneLabel": "Téléphone",
+    "locationLabel": "Localisation",
+    "profilesLabel": "Profils",
+    "copyEmail": "Copier l'adresse e-mail",
+    "copied": "Copié",
+    "form": {
+      "nameLabel": "Nom complet",
+      "namePlaceholder": "Votre nom",
+      "emailLabel": "Adresse e-mail",
+      "emailPlaceholder": "vous@exemple.com",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Présentez brièvement votre projet, votre délai ou l'opportunité...",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "errors": {
+        "nameRequired": "Veuillez saisir votre nom (au moins 2 caractères).",
+        "emailRequired": "Veuillez saisir une adresse e-mail valide.",
+        "messageRequired": "Veuillez rédiger un message (au moins 10 caractères).",
+        "sendFailed": "Impossible d'envoyer le message pour le moment. Vous pouvez écrire directement à adilouajaa@gmail.com."
+      },
+      "successTitle": "Message envoyé",
+      "successBody": "Merci pour votre prise de contact. Je reviendrai vers vous très prochainement.",
+      "demoNotice": "Mode aperçu : renseignez vos clés EmailJS dans le fichier .env pour recevoir les messages directement par e-mail.",
+      "sendAnother": "Envoyer un autre message"
+    }
+  },
+  "footer": {
+    "rights": "Tous droits réservés.",
+    "backToTop": "Haut de page"
+  }
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0f172a" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#6366f1" stroke-opacity="0.45" stroke-width="2" />
+  <text
+    x="50%"
+    y="54%"
+    dominant-baseline="middle"
+    text-anchor="middle"
+    fill="#f8fafc"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="25"
+    font-weight="700"
+    letter-spacing="-1"
+  >
+    AO
+  </text>
+  <rect x="20" y="47" width="24" height="2.5" rx="1.25" fill="#818cf8" />
+</svg>
